@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Editorial Policy | Insurance Insight</title>
-<meta name="description" content="How Insurance Insight researches, writes and updates its educational articles.">
+<title>Editorial Policy | RebelSafe</title>
+<meta name="description" content="How RebelSafe researches, writes and updates its educational articles.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://rebelsafe.click/editorial-policy.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Insurance Insight">
-<meta property="og:title" content="Editorial Policy | Insurance Insight">
-<meta property="og:description" content="How Insurance Insight researches, writes and updates its educational articles.">
+<meta property="og:site_name" content="RebelSafe">
+<meta property="og:title" content="Editorial Policy | RebelSafe">
+<meta property="og:description" content="How RebelSafe researches, writes and updates its educational articles.">
 <meta name="google-adsense-account" content="ca-pub-8390926415722428">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📰%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23c83c00' d='M50 5l38 14v28c0 24-16 39-38 48-22-9-38-24-38-48V19z'/%3E%3C/svg%3E">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8390926415722428" crossorigin="anonymous"></script>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 
@@ -65,21 +65,29 @@ main{max-width:1200px;margin:20px auto;padding:0 16px}
 .lead{font-size:19px;color:var(--muted)}
 footer{background:#111;color:#bbb;margin-top:40px;padding:28px 16px;text-align:center;font-size:14px}
 footer a{margin:0 10px;color:#fff;white-space:nowrap;line-height:2}
+.full p a,.full li a{text-decoration:underline}.img svg,.th svg,.em svg{color:#fff}
+.menu{display:none;background:none;border:1px solid #fff;color:#fff;padding:2px 10px;font:inherit}
+.find{width:100%;padding:10px 12px;margin-bottom:20px;font:inherit;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.toc summary{font-weight:700;cursor:pointer}[hidden]{display:none!important}
+@media(max-width:640px){.menu{display:block}.bar{flex-wrap:wrap;height:auto;min-height:52px}.bar a:not(.logo){display:none;width:100%}.bar.open a{display:block}.logo{margin-right:auto}}
 </style>
 </head>
 <body>
-<header><div class="bar"><a class="logo" href="index.html">📰 Insurance Insight</a><a href="index.html">Home</a><a href="insurance.html">Insurance</a><a href="loans.html">Loans</a><a href="finance.html">Finance</a><a href="about.html">About</a></div></header>
+<header><div class="bar"><a class="logo" href="index.html"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg> RebelSafe</a><button type="button" class="menu" aria-expanded="false">Menu</button><a href="index.html">Home</a><a href="insurance.html">Insurance</a><a href="loans.html">Loans</a><a href="finance.html">Finance</a><a href="about.html">About</a></div></header>
 <main>
 <article class="full"><h1>Editorial Policy</h1>
 <p class="meta">Last updated: November 14, 2026</p>
-<p>Insurance Insight publishes general educational material about insurance, loans and personal finance. Our goal is clarity, usefulness and accuracy rather than promoting a particular insurer, lender or product.</p>
+<p>RebelSafe publishes general educational material about insurance, loans and personal finance. Our goal is clarity, usefulness and accuracy rather than promoting a particular insurer, lender or product.</p>
 <p>Policy terms, rates, fees, eligibility rules and regulations can change by provider, product, location and over time. For exact coverage, costs, terms and legal requirements, readers should verify information in their own policy documents, loan agreements and official provider or regulator materials.</p>
 <p>Examples that use numbers are hypothetical and are included only to illustrate how a concept works.</p>
 <p>We may revise articles when information, standards or our explanations need improvement. If you notice an error, please tell us through the contact page.</p></article>
 </main>
 <footer>
 <p><a href="about.html">About</a><a href="editorial-policy.html">Editorial Policy</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></p>
-<p>© 2026 Insurance Insight. Educational content only – not financial, legal or insurance advice.</p>
+<p>© 2026 RebelSafe. Educational content only – not financial, legal or insurance advice.</p>
 </footer>
+<script>document.querySelector('.menu').onclick=e=>{let o=e.target.parentNode.classList.toggle('open');e.target.setAttribute('aria-expanded',o)};
+let c=document.querySelector('.copy');if(c)c.onclick=()=>navigator.clipboard.writeText(location.href).then(()=>c.textContent='Copied').catch(()=>c.textContent='Copy failed');
+let q=document.querySelector('.find');if(q)q.oninput=()=>{let v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('main .grid .card').forEach(k=>{k.hidden=!k.textContent.toLowerCase().includes(v);n+=!k.hidden});document.querySelector('.top').hidden=!!v;document.querySelector('.none').hidden=n>0}</script>
 </body>
 </html>
